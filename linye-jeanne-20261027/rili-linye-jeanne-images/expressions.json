@@ -1,0 +1,66 @@
+{
+  "character": "jeanne",
+  "default": "calm",
+  "expressions": [
+    {
+      "expr": "calm",
+      "file": "jeanne-calm.png",
+      "sha256": "3b93476ad3db7e7a8590662063c1fb3c406f4b812367e0f8389b8a6db3770e63"
+    },
+    {
+      "expr": "angry",
+      "file": "jeanne-angry.png",
+      "sha256": "6c47381d0795e5f8df349303358cc3229ca8f2704b0bd499036c06753beecb8c"
+    },
+    {
+      "expr": "happy",
+      "file": "jeanne-happy.png",
+      "sha256": "00ae0318bfc6dd2fb3e687e434e5c2d6737b966e487113964a737561bb2f70f9"
+    },
+    {
+      "expr": "shy",
+      "file": "jeanne-shy.png",
+      "sha256": "040187cd5c2cd34d933ef9d5d4e593f687583e3b2ebbb2f151a9032778caf560"
+    },
+    {
+      "expr": "awkward",
+      "file": "jeanne-awkward.png",
+      "sha256": "82a61c86a77df3384e50c98d4944edb16ea8c921159fcf797438d431c9994ed7"
+    },
+    {
+      "expr": "surprise",
+      "file": "jeanne-surprise.png",
+      "sha256": "756f2fce017b4f842a082d7355a5d24c45276ed85e9ca1260897a7a69162ba34"
+    },
+    {
+      "expr": "cry",
+      "file": "jeanne-cry.png",
+      "sha256": "3f22302efd2850a928f8e8b69675dde422271b52b6cab80d3a34b42c3e3e41b6"
+    },
+    {
+      "expr": "confused",
+      "file": "jeanne-confused.png",
+      "sha256": "ad570a879ef60d6222486eb81759ca044cca0be80abb2fba77fa3261b5807aea"
+    },
+    {
+      "expr": "touched",
+      "file": "jeanne-touched.png",
+      "sha256": "fe3258dcf5f0b392165554882c8e6ebb8607b09169aaedf20da21df9706664c2"
+    },
+    {
+      "expr": "focused",
+      "file": "jeanne-focused.png",
+      "sha256": "aa074152f5ec46635d5bcf36e3a6dbf9517319dc36e38771790d3debe494fbb5"
+    },
+    {
+      "expr": "tired",
+      "file": "jeanne-tired.png",
+      "sha256": "697aa9b3875ea67511d2ccbd48f0ed73e55b0838c4c5e21eecb40ac6380f5ba3"
+    },
+    {
+      "expr": "alert",
+      "file": "jeanne-alert.png",
+      "sha256": "e9b7a00f5c4dd07ca4a1e12baf28ee2a46004fc7c31e892d56bc3cc5943cfbcf"
+    }
+  ]
+}

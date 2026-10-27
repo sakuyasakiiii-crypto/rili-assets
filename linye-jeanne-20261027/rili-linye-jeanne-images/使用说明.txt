@@ -1,0 +1,3 @@
+林夜单立绘：linye.png
+贞德共12张：calm为第一张默认图，之后依expressions.json顺序。短码jeanne，expr与文件名对应。
+用于用户指定GitHub图片仓库及Rili表格；不含角色私有设定或凭证。
